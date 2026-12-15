@@ -1,5 +1,7 @@
 # الشبكات المستوى الرابع
 
+النسخة الإنجليزية: [networking-level-four-en](https://github.com/ahmed-diaa1/networking-level-four-en)  
+
 ده المستوى الرابع بعد [المستوى التالت](https://github.com/ahmed-diaa1/networking-level-three)  
 اللي هناك دخل جوه المصافحة والعدادات  
 واللي هنا بيبص على الاسم على السيرفر والحجم الأقصى والتزامن  
